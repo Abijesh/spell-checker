@@ -1,0 +1,5 @@
+harper-py==0.2.0
+pyobjc-framework-Cocoa>=11,<14
+pyobjc-framework-Vision>=11,<14
+pyobjc-framework-ScreenCaptureKit>=11,<14
+pyobjc-framework-Quartz>=11,<14
